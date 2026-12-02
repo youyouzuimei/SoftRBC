@@ -1,0 +1,7 @@
+# Install a PyTorch build compatible with the local CUDA environment.
+torch>=2.1
+transformers>=4.40
+accelerate>=0.30
+datasets>=2.18
+numpy>=1.24
+scikit-learn>=1.3

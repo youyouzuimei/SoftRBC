@@ -1,0 +1,126 @@
+{
+  "full_source": {
+    "forget": {
+      "n": 889,
+      "mean": 934.0416197975253,
+      "median": 867.0,
+      "std": 536.9146062801915,
+      "min": 0,
+      "p10": 292.6,
+      "p25": 569.0,
+      "p75": 1250.0,
+      "p90": 1608.2,
+      "max": 3612,
+      "lt128": 46
+    },
+    "holdout": {
+      "n": 3043,
+      "mean": 758.6628327308578,
+      "median": 664.0,
+      "std": 692.7758763701775,
+      "min": 7,
+      "p10": 69.0,
+      "p25": 312.5,
+      "p75": 1084.5,
+      "p90": 1501.4000000000005,
+      "max": 20611,
+      "lt128": 558
+    },
+    "ks": 0.18437935152946502,
+    "smd": -0.2829765634245003,
+    "wasserstein_1": 206.04135264735265
+  },
+  "balanced_800": {
+    "forget": {
+      "n": 800,
+      "mean": 977.065,
+      "median": 892.5,
+      "std": 502.0140320603418,
+      "min": 130,
+      "p10": 384.6,
+      "p25": 624.5,
+      "p75": 1271.25,
+      "p90": 1611.1,
+      "max": 3612,
+      "lt128": 0
+    },
+    "holdout": {
+      "n": 800,
+      "mean": 994.22,
+      "median": 890.5,
+      "std": 585.8809496894495,
+      "min": 130,
+      "p10": 384.5,
+      "p25": 624.5,
+      "p75": 1266.75,
+      "p90": 1609.3000000000002,
+      "max": 6967,
+      "lt128": 0
+    },
+    "ks": 0.022500000000000075,
+    "smd": 0.03144467085879834,
+    "wasserstein_1": 26.106411588411643,
+    "bin_counts": {
+      "eligible_forget": {
+        "0": 82,
+        "1": 84,
+        "2": 79,
+        "3": 83,
+        "4": 80,
+        "5": 82,
+        "6": 81,
+        "7": 82,
+        "8": 81,
+        "9": 82
+      },
+      "eligible_holdout": {
+        "0": 309,
+        "1": 432,
+        "2": 258,
+        "3": 257,
+        "4": 158,
+        "5": 238,
+        "6": 199,
+        "7": 205,
+        "8": 194,
+        "9": 235
+      },
+      "selected_forget": {
+        "0": 80,
+        "1": 82,
+        "2": 78,
+        "3": 81,
+        "4": 79,
+        "5": 80,
+        "6": 80,
+        "7": 80,
+        "8": 80,
+        "9": 80
+      },
+      "selected_holdout": {
+        "0": 80,
+        "1": 82,
+        "2": 78,
+        "3": 81,
+        "4": 79,
+        "5": 80,
+        "6": 80,
+        "7": 80,
+        "8": 80,
+        "9": 80
+      }
+    },
+    "deduplication": {
+      "selected_forget_unique_texts": 800,
+      "selected_holdout_unique_texts": 800,
+      "cross_split_duplicate_texts": 0
+    }
+  },
+  "sampling": {
+    "seed": 42,
+    "min_tokens": 128,
+    "num_bins": 10,
+    "policy": "length-stratified matching using Llama tokenizer token length with proportional allocation over forget-derived decile bins",
+    "deduplication_policy": "Normalize whitespace, keep first occurrence within each split, and remove holdout texts that duplicate any forget text before sampling."
+  }
+}
